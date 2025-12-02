@@ -1,0 +1,163 @@
+{
+  "Item Name" : "1/2 Dozen Meat Shawerma",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/01C1CF879220746FB20BD3C40D38D32F?width=172&amp;height=172",
+  "Item Description" : "6 X Authentic Juicy Egyptian Meat Shawerma Sandwiches, in Caizer bread, Contains Meat, Parsely, Mint, Tahini, Onions, and Tomatoes",
+  "Price (EGP)" : "490.00",
+  "Category" : "Meat Shawerma"
+}, {
+  "Item Name" : "Dozen Meat Shawerma",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/424DA8B51F4B576029E09945CA4207D7?width=172&amp;height=172",
+  "Item Description" : "12 X Authentic Juicy Egyptian Meat Shawerma Sandwiches, in Caizer bread, Contains Meat, Parsely, Mint, Tahini, Onions, and Tomatoes",
+  "Price (EGP)" : "975.00",
+  "Category" : "Meat Shawerma"
+}, {
+  "Item Name" : "250 gm Meat Shawerma Plain",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/C57DA0FB17948915A77CBE099D9A53CF?width=172&amp;height=172",
+  "Item Description" : "Indulge in the authentic taste of our juicy Egyptian meat shawerma that comes with a side of fresh parsley, tomatoes, onions, and rich tahini sauce, all served in a plate. You'll be pleased to know that the dish weighs 1/4 Kg and features plain shawerma meat that you can customize with your favorite toppings. Go ahead and treat yourself to this delightful meal that will surely satisfy your cravings!",
+  "Price (EGP)" : "385.00",
+  "Category" : "Meat Shawerma"
+}, {
+  "Item Name" : "500 gm Meat Shawerma Plain",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/D3C8962A6BEB7DB3B3669A82B24D06DB?width=172&amp;height=172",
+  "Item Description" : "Indulge in the authentic taste of our juicy Egyptian meat shawerma that comes with a side of fresh parsley, tomatoes, onions, and rich tahini sauce, all served in a plate. You'll be pleased to know that the dish weighs 1/2 Kg and features plain shawerma meat that you can customize with your favorite toppings. Go ahead and treat yourself to this delightful meal that will surely satisfy your cravings!",
+  "Price (EGP)" : "750.00",
+  "Category" : "Meat Shawerma"
+}, {
+  "Item Name" : "1 Kg Meat Shawerma Plain",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/E241F9F711386394740EFFA329AF61A5?width=172&amp;height=172",
+  "Item Description" : "Indulge in the authentic taste of our juicy Egyptian meat shawerma that comes with a side of fresh parsley, tomatoes, onions, and rich tahini sauce, all served in a plate. You'll be pleased to know that the dish weighs 1 Kg and features plain shawerma meat that you can customize with your favorite toppings. Go ahead and treat yourself to this delightful meal that will surely satisfy your cravings!",
+  "Price (EGP)" : "1317.00",
+  "Category" : "Meat Shawerma"
+}, {
+  "Item Name" : "500gm Meat Shawerma blend",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/0165AB2A872958FE89D8B54E28BBE613?width=172&amp;height=172",
+  "Item Description" : "Indulge in the succulent flavors of our authentic juicy blended meat, served on a plate with a perfect mix of shawerma meat, onions, tomatoes, parsley, and tahini, weighing 1/2 kg.",
+  "Price (EGP)" : "660.00",
+  "Category" : "Meat Shawerma"
+}, {
+  "Item Name" : "1 Kg Meat Shawerma blend",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/F41A526DB0F4DE474F86ED5225C06F10?width=172&amp;height=172",
+  "Item Description" : "Indulge in the succulent flavors of our authentic juicy blended meat, served on a plate with a perfect mix of shawerma meat, onions, tomatoes, parsley, and tahini, weighing 1 kg.",
+  "Price (EGP)" : "1185.00",
+  "Category" : "Meat Shawerma"
+}, {
+  "Item Name" : "Chicken Shawarma Sandwich",
+  "Item Image" : "https://images.deliveryhero.io/image/global-menu-service/HF_EG/vendor/725803/product/203041861/190af729-6b92-4a90-9d38-1cf5f8c48ddc_enhanced.jpg?width=172&amp;height=172",
+  "Item Description" : "Indulge in the flavors of Egypt with our authentic Chicken Shawerma Sandwich, featuring marinated chicken, pico de gallo, pickles, mint, and tomeya sauce.",
+  "Price (EGP)" : "75.00",
+  "Category" : "Chicken Shawerma"
+}, {
+  "Item Name" : "1/2 Dozen Chicken Shawerma",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/F04432E4566AB5BE6239D133806CB4F9?width=172&amp;height=172",
+  "Item Description" : "Savor the exquisite taste of Egypt with our 6-piece Chicken Shawerma Sandwiches, crafted with marinated chicken, pico de gallo, pickles, mint, and our signature tomeya sauce.",
+  "Price (EGP)" : "445.00",
+  "Category" : "Chicken Shawerma"
+}, {
+  "Item Name" : "Dozen Chicken Shawerma",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/D067A0349DFE9153BAAF5E057B3920AD?width=172&amp;height=172",
+  "Item Description" : "Savor the exquisite taste of Egypt with our 12-piece Chicken Shawerma Sandwiches, crafted with marinated chicken, pico de gallo, pickles, mint, and our signature tomeya sauce.",
+  "Price (EGP)" : "885.00",
+  "Category" : "Chicken Shawerma"
+}, {
+  "Item Name" : "250 gm Chicken Shawerma Serving",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/0D8EFF4BCF4D743D686AF6C7F680EFC4?width=172&amp;height=172",
+  "Item Description" : "Indulge in our 1/4 kg plate of authentic chicken shawerma, cooked to perfection. Savor the explosive flavors of pico de gallo salad, mint leaves, tomeya sauce, and pickles as they complement the juicy chicken. Don't hesitate to treat yourself to the best!",
+  "Price (EGP)" : "300.00",
+  "Category" : "Chicken Shawerma"
+}, {
+  "Item Name" : "500 gm Chicken Shawerma Serving",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/99673D80BB1C1130F0FCEA28E37EC0CD?width=172&amp;height=172",
+  "Item Description" : "Indulge in our 1/2 kg plate of authentic chicken shawerma, cooked to perfection. Savor the explosive flavors of pico de gallo salad, mint leaves, tomeya sauce, and pickles as they complement the juicy chicken. Don't hesitate to treat yourself to the best!",
+  "Price (EGP)" : "590.00",
+  "Category" : "Chicken Shawerma"
+}, {
+  "Item Name" : "1 Kg chicken Shawerma Serving",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/E5BA204EFB5833D861A1EBA3AF1B60A9?width=172&amp;height=172",
+  "Item Description" : "Indulge in our 1 kg plate of authentic chicken shawerma, cooked to perfection. Savor the explosive flavors of pico de gallo salad, mint leaves, tomeya sauce, and pickles as they complement the juicy chicken. Don't hesitate to treat yourself to the best!",
+  "Price (EGP)" : "1065.33",
+  "Category" : "Chicken Shawerma"
+}, {
+  "Item Name" : "Tahini",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/375ADE7BC36685EF07DE60E81432EDCB?width=172&amp;height=172",
+  "Item Description" : "77 grams of our traditional Tahini Sauce",
+  "Price (EGP)" : "25.00",
+  "Category" : "Extras"
+}, {
+  "Item Name" : "Tomeya",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/94742C146DEF04B8BA5D81E75F562A9A?width=172&amp;height=172",
+  "Item Description" : "77 grams of our traditional tomeya sauce",
+  "Price (EGP)" : "25.00",
+  "Category" : "Extras"
+}, {
+  "Item Name" : "Torshy",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/E9DAAE82C876FEB8142E057D4A748D9B?width=172&amp;height=172",
+  "Item Description" : "Torshy",
+  "Price (EGP)" : "25.00",
+  "Category" : "Extras"
+}, {
+  "Item Name" : "Fries",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/C38581189F5F1C36DE73E2CDEE66D78F?width=172&amp;height=172",
+  "Item Description" : "120 gm Fried Fries",
+  "Price (EGP)" : "70.00",
+  "Category" : "Extras"
+}, {
+  "Item Name" : "Small Water",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/C6E6FE51BB11DEF0A9D28384A4798E1F?width=172&amp;height=172",
+  "Item Description" : "330 ml Water bottle",
+  "Price (EGP)" : "20.00",
+  "Category" : "Drinks"
+}, {
+  "Item Name" : "Sobia",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/B6A325CDDAA2B147D6255EE9F4DE0C67?width=172&amp;height=172",
+  "Item Description" : "280 ml Sobia",
+  "Price (EGP)" : "65.00",
+  "Category" : "Drinks"
+}, {
+  "Item Name" : "Mango",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/F23BFF8B8A97D578195E3808BF91D2F3?width=172&amp;height=172",
+  "Item Description" : "280 ml of Fresh Mango",
+  "Price (EGP)" : "70.00",
+  "Category" : "Drinks"
+}, {
+  "Item Name" : "V-Cola",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/03BD06E56E53E3BFA77516773765F904?width=172&amp;height=172",
+  "Item Description" : "V Cola Soft Drink",
+  "Price (EGP)" : "30.00",
+  "Category" : "Drinks"
+}, {
+  "Item Name" : "V-Seven Pineapple",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/D326E9B83DE729E40885B1B460E61E4B?width=172&amp;height=172",
+  "Item Description" : "V Seven Soft Drink",
+  "Price (EGP)" : "30.00",
+  "Category" : "Drinks"
+}, {
+  "Item Name" : "V-Seven Blueberry",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/047C24A26AD17F4DD962C54BB9327461?width=172&amp;height=172",
+  "Item Description" : "V Seven Soft Drink",
+  "Price (EGP)" : "30.00",
+  "Category" : "Drinks"
+}, {
+  "Item Name" : "V-Seven Pomegranate",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/D87DD50CF1546D649F70F87E1F08D670?width=172&amp;height=172",
+  "Item Description" : "V Seven Soft Drink",
+  "Price (EGP)" : "30.00",
+  "Category" : "Drinks"
+}, {
+  "Item Name" : "V-Seven Pina Colada",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/CF9CDDD5D54391BC18BB8D177A60224E?width=172&amp;height=172",
+  "Item Description" : "V Seven Soft Drink",
+  "Price (EGP)" : "30.00",
+  "Category" : "Drinks"
+}, {
+  "Item Name" : "V-Seven Lemon Lime",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/2A89A410259B2F1F24F8C1F95057B9D9?width=172&amp;height=172",
+  "Item Description" : "V Seven Soft Drink",
+  "Price (EGP)" : "30.00",
+  "Category" : "Drinks"
+}, {
+  "Item Name" : "V-Cola Diet",
+  "Item Image" : "https://images.deliveryhero.io/image/talabat/MenuItems/3068CE3888050F900F61012DE112AD2F?width=172&amp;height=172",
+  "Item Description" : "V Cola Soft Drink",
+  "Price (EGP)" : "30.00",
+  "Category" : "Drinks"
+}
